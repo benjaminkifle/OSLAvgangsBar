@@ -19,7 +19,7 @@ Live departure times for Oslo public transport in the macOS menu bar.
 Clone the repo and run `build.sh`. It builds the app, installs it in `/Applications` and starts it.
 
 ```
-https://github.com/benjaminkifle/OSLAvgangsBar.git
+git clone https://github.com/benjaminkifle/OSLAvgangsBar.git
 ```
 
 ## Use
